@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTP Verification - Professional Portal</title>
+    <link rel="stylesheet" href="./css/otp-verification.css">
+</head>
+<body>
+    <div class="background-carousel">
+        <div class="background-slide active"></div>
+        <div class="background-slide"></div>
+        <div class="background-slide"></div>
+        <div class="background-slide"></div>
+    </div>
+    
+    <div class="background-overlay"></div>
+    
+    <div class="floating-elements">
+        <div class="floating-shape"></div>
+        <div class="floating-shape"></div>
+        <div class="floating-shape"></div>
+        <div class="floating-shape"></div>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <div class="header-icon">
+                <svg class="shield-icon" viewBox="0 0 24 24">
+                    <path d="M12,1L3,5V11C3,16.55 6.84,21.74 12,23C17.16,21.74 21,16.55 21,11V5L12,1M12,7C13.4,7 14.8,8.6 14.8,10V11.5C15.4,11.5 16,12.4 16,13V16C16,17.4 15.4,18 14.8,18H9.2C8.6,18 8,17.4 8,16V13C8,12.4 8.6,11.5 9.2,11.5V10C9.2,8.6 10.6,7 12,7M12,8.2C11.2,8.2 10.5,8.7 10.5,10V11.5H13.5V10C13.5,8.7 12.8,8.2 12,8.2Z"/>
+                </svg>
+            </div>
+            <h1>Verify Your Account</h1>
+            <p>We've sent a 6-digit verification code to your email address</p>
+            <div class="email-display" id="emailDisplay">user@example.com</div>
+        </div>
+        
+        <div class="form-container">
+            <div class="otp-container">
+                <label class="otp-label">Enter 6-Digit Code</label>
+                <div class="otp-inputs">
+                    <input type="text" class="otp-input" maxlength="1" data-index="0">
+                    <input type="text" class="otp-input" maxlength="1" data-index="1">
+                    <input type="text" class="otp-input" maxlength="1" data-index="2">
+                    <input type="text" class="otp-input" maxlength="1" data-index="3">
+                    <input type="text" class="otp-input" maxlength="1" data-index="4">
+                    <input type="text" class="otp-input" maxlength="1" data-index="5">
+                </div>
+                
+                <div class="timer-display">
+                    <div class="timer-circle">
+                        <span class="timer-text">Code expires in: </span>
+                        <span id="timer" class="timer-text">05:00</span>
+                    </div>
+                </div>
+            </div>
+
+            <button type="button" id="verifyBtn" class="submit-btn" disabled>Verify Code</button>
+
+            <div class="resend-section">
+                <p style="margin-bottom: 10px; color: #666; font-size: clamp(12px, 3vw, 14px);">Didn't receive the code?</p>
+                <button id="resendBtn" class="resend-btn" disabled>Resend Code</button>
+            </div>
+
+            <div class="back-link">
+                <a href="#" onclick="goBack()">Back to Sign In</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="carousel-indicators">
+        <div class="carousel-dot active" onclick="switchToSlide(0)"></div>
+        <div class="carousel-dot" onclick="switchToSlide(1)"></div>
+        <div class="carousel-dot" onclick="switchToSlide(2)"></div>
+        <div class="carousel-dot" onclick="switchToSlide(3)"></div>
+    </div>
+
+    <script src="./js/otp-verification.js"></script>
+</body>
+</html>
+        
