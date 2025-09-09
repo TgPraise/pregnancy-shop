@@ -94,7 +94,7 @@ function showError(elementId, message) {
 
 // Google signup button
 document.getElementById('googleSignup').addEventListener('click', function () {
-    alert('Google Sign-up clicked! In a real app, this would redirect to Google OAuth.');
+    alert('Google Sign-up clicked! waiting to redirect to Google OAuth.');
 });
 
 // Login link

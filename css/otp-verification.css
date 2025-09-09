@@ -11,7 +11,7 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    height: 100vh;
+    height: fit-content;
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -170,8 +170,8 @@ body {
         0 0 0 1px rgba(255, 255, 255, 0.2);
     overflow: hidden;
     width: 100%;
-    max-width: 420px;
-    max-height: calc(100vh - 20px);
+    max-width: 600px;
+    min-height: calc(100vh - 20px);
     overflow-y: auto;
     animation: containerEntrance 1s ease-out;
     position: relative;
