@@ -1,108 +1,157 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sign Up - Join Us Today</title>
-    <link rel="stylesheet" href="./css/sign_up.css">
-</head>
-<body>
+    <link rel="stylesheet" href="./css/sign_up.css" />
+  </head>
+  <body>
     <!-- Added carousel background container -->
     <div class="carousel-background">
-        <div class="background-slide active" data-bg="1"></div>
-        <div class="background-slide" data-bg="2"></div>
-        <div class="background-slide" data-bg="3"></div>
-        <div class="background-slide" data-bg="4"></div>
+      <div class="background-slide active" data-bg="1"></div>
+      <div class="background-slide" data-bg="2"></div>
+      <div class="background-slide" data-bg="3"></div>
+      <div class="background-slide" data-bg="4"></div>
     </div>
-    
+
     <div class="container">
-        <div class="header">
-            <h1>Welcome</h1>
-            <p>Create your professional account</p>
-        </div>
-        
-        <div class="form-container">
-            <form id="signupForm">
-                <div class="form-group">
-                    <label for="fullName">Full Name</label>
-                    <input type="text" id="fullName" name="fullName" required>
-                    <div class="error-message" id="fullNameError">Please enter your full name</div>
-                </div>
+      <div class="header">
+        <h1>Welcome</h1>
+        <p>Create your professional account</p>
+      </div>
 
-                <div class="form-group">
-                    <label for="nationality">Nationality</label>
-                    <select id="nationality" name="nationality" required>
-                        <option value="">Select your nationality</option>
-                        <option value="US">United States</option>
-                        <option value="UK">United Kingdom</option>
-                        <option value="CA">Canada</option>
-                        <option value="AU">Australia</option>
-                        <option value="DE">Germany</option>
-                        <option value="FR">France</option>
-                        <option value="IT">Italy</option>
-                        <option value="ES">Spain</option>
-                        <option value="NL">Netherlands</option>
-                        <option value="SE">Sweden</option>
-                        <option value="NO">Norway</option>
-                        <option value="DK">Denmark</option>
-                        <option value="JP">Japan</option>
-                        <option value="KR">South Korea</option>
-                        <option value="CN">China</option>
-                        <option value="IN">India</option>
-                        <option value="BR">Brazil</option>
-                        <option value="MX">Mexico</option>
-                        <option value="NG">Nigeria</option>
-                        <option value="ZA">South Africa</option>
-                        <option value="other">Other</option>
-                    </select>
-                    <div class="error-message" id="nationalityError">Please select your nationality</div>
-                </div>
-
-                <div class="form-group">
-                    <label for="email">Email Address</label>
-                    <input type="email" id="email" name="email" required>
-                    <div class="error-message" id="emailError">Please enter a valid email address</div>
-                </div>
-
-                <div class="form-group">
-                    <label for="password">Password</label>
-                    <input type="password" id="password" name="password" required>
-                    <div class="password-strength" id="passwordStrength"></div>
-                    <div class="error-message" id="passwordError">Password must be at least 8 characters long</div>
-                </div>
-
-                <div class="form-group">
-                    <label for="confirmPassword">Confirm Password</label>
-                    <input type="password" id="confirmPassword" name="confirmPassword" required>
-                    <div class="error-message" id="confirmPasswordError">Passwords do not match</div>
-                </div>
-
-                <button type="submit" class="submit-btn">Create Account</button>
-            </form>
-
-            <div class="divider">
-                <span>or</span>
+      <div class="form-container">
+        <form id="signupForm">
+          <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" name="fullName" required />
+            <div class="error-message" id="fullNameError">
+              Please enter your full name
             </div>
+          </div>
 
-            <button class="google-btn" onclick="signUpWithGoogle()">
-                <svg class="google-icon" viewBox="0 0 24 24">
-                    <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
-                    <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
-                    <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
-                    <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
-                </svg>
-                Continue with Google
-            </button>
+          <div class="form-group">
+            <label for="state_of_residence">state of residence</label>
+            <select id="nationality" name="state_of_residence" required>
+              <option value="">Select your state of residence</option>
+              <option value="abia">Abia</option>
+              <option value="adamawa">Adamawa</option>
+              <option value="akwa-ibom">Akwa Ibom</option>
+              <option value="anambra">Anambra</option>
+              <option value="bauchi">Bauchi</option>
+              <option value="bayelsa">Bayelsa</option>
+              <option value="benue">Benue</option>
+              <option value="borno">Borno</option>
+              <option value="cross-river">Cross River</option>
+              <option value="delta">Delta</option>
+              <option value="ebonyi">Ebonyi</option>
+              <option value="edo">Edo</option>
+              <option value="ekiti">Ekiti</option>
+              <option value="enugu">Enugu</option>
+              <option value="fct">Federal Capital Territory (Abuja)</option>
+              <option value="gombe">Gombe</option>
+              <option value="imo">Imo</option>
+              <option value="jigawa">Jigawa</option>
+              <option value="kaduna">Kaduna</option>
+              <option value="kano">Kano</option>
+              <option value="katsina">Katsina</option>
+              <option value="kebbi">Kebbi</option>
+              <option value="kogi">Kogi</option>
+              <option value="kwara">Kwara</option>
+              <option value="lagos">Lagos</option>
+              <option value="nasarawa">Nasarawa</option>
+              <option value="niger">Niger</option>
+              <option value="ogun">Ogun</option>
+              <option value="ondo">Ondo</option>
+              <option value="osun">Osun</option>
+              <option value="oyo">Oyo</option>
+              <option value="plateau">Plateau</option>
+              <option value="rivers">Rivers</option>
+              <option value="sokoto">Sokoto</option>
+              <option value="taraba">Taraba</option>
+              <option value="yobe">Yobe</option>
+              <option value="zamfara">Zamfara</option>
+            </select>
 
-            <div class="footer-links">
-                <a href="#" onclick="showLogin()">Already have an account? Sign In</a>
-                <br><br>
-                <a href="#" onclick="window.location.href = 'forget_password_page.html'">Forgot Password?</a>
-                <a href="#">Privacy Policy</a>
+
+            <div class="error-message" id="nationalityError">
+              Please select your State of Residence
             </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required />
+            <div class="error-message" id="emailError">
+              Please enter a valid email address
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required />
+            <div class="password-strength" id="passwordStrength"></div>
+            <div class="error-message" id="passwordError">
+              Password must be at least 8 characters long
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="confirmPassword">Confirm Password</label>
+            <input
+              type="password"
+              id="confirmPassword"
+              name="confirmPassword"
+              required
+            />
+            <div class="error-message" id="confirmPasswordError">
+              Passwords do not match
+            </div>
+          </div>
+
+          <button type="submit" class="submit-btn">Create Account</button>
+        </form>
+
+        <div class="divider">
+          <span>or</span>
         </div>
+
+        <button class="google-btn" onclick="signUpWithGoogle()">
+          <svg class="google-icon" viewBox="0 0 24 24">
+            <path
+              fill="#4285F4"
+              d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
+            />
+            <path
+              fill="#34A853"
+              d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"
+            />
+            <path
+              fill="#FBBC05"
+              d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"
+            />
+            <path
+              fill="#EA4335"
+              d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"
+            />
+          </svg>
+          Continue with Google
+        </button>
+
+        <div class="footer-links">
+          <a href="#" onclick="showLogin()">Already have an account? Sign In</a>
+          <br /><br />
+          <a
+            href="#"
+            onclick="window.location.href = 'forget_password_page.html'"
+            >Forgot Password?</a
+          >
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
     </div>
 
     <script src="./js/sign_up.js"></script>
-</body>
+  </body>
 </html>

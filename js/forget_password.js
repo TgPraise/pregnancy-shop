@@ -108,7 +108,7 @@ form.addEventListener('submit', function (e) {
             submitBtn.style.background = 'linear-gradient(135deg, #28a745 0%, #20c997 100%)';
 
             setTimeout(() => {
-                alert('Password reset link has been sent to your email address. Please check your inbox.');
+                window.location.href = "otp_verification_page.html?email=" + encodeURIComponent(emailField.value);
                 submitBtn.innerHTML = originalText;
                 submitBtn.disabled = false;
                 submitBtn.style.opacity = '1';
@@ -148,3 +148,4 @@ style.textContent = `
             }
         `;
 document.head.appendChild(style);
+

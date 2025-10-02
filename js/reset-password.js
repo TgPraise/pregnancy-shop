@@ -248,7 +248,7 @@ function goBack() {
     container.style.animation = 'slideOut 0.5s ease-in forwards';
 
     setTimeout(() => {
-        alert('This would redirect back to the sign-in page.');
+        window.location.href = 'login.html';
         container.style.animation = '';
     }, 500);
 }

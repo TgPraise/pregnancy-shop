@@ -5,6 +5,8 @@ const slides = document.querySelectorAll('.background-slide');
 const dots = document.querySelectorAll('.carousel-dot');
 const totalSlides = slides.length;
 
+import { displayEmailInOtpPage } from "./forget_password.js";
+
 function changeBackground() {
     slides[currentSlide].classList.remove('active');
     dots[currentSlide].classList.remove('active');
@@ -265,5 +267,4 @@ function goBack() {
 // Focus first input on load
 otpInputs[0].focus();
 
-// Set demo email (in real app, this would come from the previous page)
-document.getElementById('emailDisplay').textContent = 'demo@example.com';
+

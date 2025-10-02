@@ -82,7 +82,15 @@ form.addEventListener('submit', function (e) {
 
     if (isValid) {
         // Simulate successful signup
-        alert('Account created successfully! Welcome aboard!');
+        console.log("Login Successful!");
+        window.location.href = "index.html";
+        //sumbit to server
+        console.log("Form data:", {
+            email: emailInput.value,
+            password: passwordInput.value
+        });
+    } else {
+        alert('Please correct the errors in the form.');
     }
 });
 
@@ -94,7 +102,7 @@ function showError(elementId, message) {
 
 // Google signup button
 document.getElementById('googleSignup').addEventListener('click', function () {
-    alert('Google Sign-up clicked! waiting to redirect to Google OAuth.');
+    alert('This feature is coming soon!');
 });
 
 // Login link

@@ -125,8 +125,8 @@ form.addEventListener("submit", (e) => {
   })
 
   if (allValid) {
-    // Simulate successful signup
-    alert("Account created successfully! Welcome to the platform.")
+    console.log("Form submitted successfully!")
+    window.location.href = "login.html"
     // In a real application, you would submit the form data to your server
     console.log("Form data:", {
       fullName: fields.fullName.value,
@@ -141,7 +141,7 @@ form.addEventListener("submit", (e) => {
 
 function signUpWithGoogle() {
   // In a real application, this would integrate with Google OAuth
-  alert("Google Sign-up would be initiated here. This would redirect to Google OAuth.")
+  alert("This feature is coming soon!")
   console.log("Google sign-up initiated")
 }
 
@@ -149,7 +149,6 @@ function showLogin() {
   window.location.href = "login.html"
 }
 
-// Add subtle animations on focus
 Object.values(fields).forEach((field) => {
   field.addEventListener("focus", function () {
     this.style.transform = "scale(1.02)"

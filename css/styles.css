@@ -1,0 +1,719 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #1a1a1a;
+  line-height: 1.6;
+}
+
+/* ============ HEADER STYLES ============ */
+header {
+  background: white;
+  padding: 24px 48px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: box-shadow 0.3s ease;
+}
+
+header:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.brand {
+  font-size: clamp(22px, 2.5vw, 28px);
+  font-weight: 700;
+  color: #1a1a1a;
+  letter-spacing: -0.5px;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.brand:hover {
+  opacity: 0.7;
+}
+
+nav {
+  display: flex;
+  gap: clamp(24px, 3vw, 40px);
+}
+
+nav a {
+  text-decoration: none;
+  color: #4a4a4a;
+  font-weight: 500;
+  font-size: clamp(14px, 1.5vw, 16px);
+  position: relative;
+  transition: color 0.3s ease;
+  padding: 8px 0;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #1a1a1a;
+  transition: width 0.3s ease;
+}
+
+nav a:hover {
+  color: #1a1a1a;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+.icons {
+  display: flex;
+  gap: clamp(16px, 2vw, 24px);
+  align-items: center;
+}
+
+.icon-wrapper {
+  position: relative;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.icon-wrapper:hover {
+  opacity: 0.7;
+}
+
+.cart-icon,
+.profile-icon {
+  width: clamp(22px, 2.5vw, 26px);
+  height: clamp(22px, 2.5vw, 26px);
+  stroke: #1a1a1a;
+  stroke-width: 2;
+  fill: none;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #1a1a1a;
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ============ HERO SECTION ============ */
+.hero-section {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("../assets/images/2149657670\ 1.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: clamp(2rem, 5vw, 5rem);
+}
+
+.hero-section h1 {
+  font-size: clamp(2rem, 4.5vw, 4rem);
+  margin-bottom: clamp(32px, 4vh, 48px);
+  font-weight: 300;
+  line-height: 1.2;
+  max-width: 900px;
+  letter-spacing: -0.5px;
+}
+
+.hero-button-holders {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
+
+.hero-button,
+.hero-btn {
+  padding: clamp(12px, 1.5vh, 16px) clamp(28px, 3vw, 36px);
+  font-size: clamp(14px, 1.5vw, 16px);
+  font-weight: 500;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.hero-button {
+  background-color: white;
+  color: #1a1a1a;
+}
+
+.hero-button:hover {
+  background-color: #f0f0f0;
+}
+
+.hero-btn {
+  background-color: transparent;
+  border: 1px solid white;
+  color: white;
+}
+
+.hero-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* ============ JOURNEY SECTION ============ */
+.journey {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: clamp(3rem, 8vw, 6rem) clamp(24px, 5vw, 80px);
+  gap: clamp(3rem, 6vw, 6rem);
+  flex-wrap: wrap;
+}
+
+.journey-text-area {
+  flex: 1;
+  min-width: min(100%, 450px);
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.journey-title {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  margin-bottom: clamp(24px, 3vh, 32px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+.journey-text {
+  font-size: clamp(15px, 1.5vw, 17px);
+  line-height: 1.7;
+  color: #4a4a4a;
+  margin-bottom: clamp(32px, 4vh, 40px);
+}
+
+.journey-btn-holder {
+  margin-top: clamp(16px, 2vh, 24px);
+}
+
+.journey-btn {
+  padding: clamp(14px, 1.8vh, 16px) clamp(32px, 4vw, 40px);
+  font-size: clamp(14px, 1.5vw, 16px);
+  font-weight: 500;
+  color: white;
+  background-color: #1a1a1a;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.journey-btn:hover {
+  background-color: #333;
+  transform: translateY(-2px);
+}
+
+.journey-img-area {
+  flex: 1;
+  min-width: min(100%, 350px);
+  max-width: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.journey-img {
+  width: 100%;
+  aspect-ratio: 3/4;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  transition: transform 0.3s ease;
+  background: url(../assets/images/pregnacy-shot.jpg);
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.journey-img:hover {
+  transform: scale(1.03);
+}
+
+/* ============ SERVICE SECTION ============ */
+.service {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: clamp(3rem, 8vw, 6rem) clamp(24px, 5vw, 80px);
+  gap: clamp(3rem, 6vw, 6rem);
+  flex-wrap: wrap;
+  background: #fafafa;
+}
+
+.service-text-area {
+  flex: 1;
+  min-width: min(100%, 450px);
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.service-id {
+  font-size: clamp(12px, 1.3vw, 14px);
+  margin-bottom: clamp(24px, 3vh, 32px);
+  color: #666;
+  font-weight: 500;
+  padding: 8px 20px;
+  border: 1px solid #d0d0d0;
+  border-radius: 20px;
+  background-color: white;
+  cursor: default;
+  display: inline-block;
+  width: fit-content;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.service-title {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  margin-bottom: clamp(24px, 3vh, 32px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+.service-text {
+  font-size: clamp(15px, 1.5vw, 17px);
+  margin-bottom: clamp(32px, 4vh, 40px);
+  line-height: 1.7;
+  color: #4a4a4a;
+}
+
+.service-btn {
+  padding: clamp(14px, 1.8vh, 16px) clamp(32px, 4vw, 40px);
+  font-size: clamp(14px, 1.5vw, 16px);
+  font-weight: 500;
+  color: white;
+  background-color: #1a1a1a;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+  width: fit-content;
+}
+
+.service-btn:hover {
+  background-color: #333;
+  transform: translateY(-2px);
+}
+
+.service-card-area {
+  flex: 1;
+  min-width: min(100%, 450px);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: clamp(20px, 3vw, 24px);
+}
+
+.service-card {
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(32px, 4vw, 40px);
+  text-align: left;
+  transition: all 0.3s ease;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 2 7px 12px rgba(0, 0, 0, 0.12);
+}
+
+.card-icon {
+  width: clamp(60px, 12vw, 70px);
+  height: clamp(60px, 12vw, 70px);
+  border-radius: 50%;
+  margin-bottom: clamp(20px, 3vh, 24px);
+  background: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-icon img {
+  width: 50%;
+  height: 50%;
+  object-fit: contain;
+}
+
+.two,
+.three {
+  background: #f0f0f0;
+}
+
+.card-title {
+  font-weight: 600;
+  font-size: clamp(18px, 2vw, 20px);
+  margin-bottom: clamp(8px, 1vh, 12px);
+  line-height: 1.3;
+}
+
+.card-desc {
+  font-size: clamp(14px, 1.3vw, 15px);
+  line-height: 1.6;
+  color: #666;
+}
+
+.black {
+  background-color: #1a1a1a;
+  color: #fff;
+}
+
+.black .card-icon {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.black .card-desc {
+  color: #d0d0d0;
+}
+
+/* ============ CONTACT SECTION ============ */
+.Contact {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../assets/images/Smiley\ mother\ holding\ kid\ side\ view\ _\ Free\ Photo\ 1.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(3rem, 6vw, 5rem) clamp(24px, 5vw, 48px);
+  color: white;
+}
+
+.contact-header {
+  text-align: center;
+  font-weight: 600;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  margin-bottom: clamp(16px, 2vh, 24px);
+  color: #fff;
+  letter-spacing: -0.5px;
+}
+
+.contact-para {
+  text-align: center;
+  max-width: 700px;
+  margin-bottom: clamp(40px, 5vh, 56px);
+  color: rgba(255, 255, 255, 0.9);
+  font-size: clamp(15px, 1.5vw, 17px);
+  line-height: 1.7;
+}
+
+.contact-info {
+  display: flex;
+  width: 100%;
+  max-width: 1100px;
+  padding: clamp(32px, 4vw, 48px);
+  border-radius: 4px;
+  gap: clamp(32px, 5vw, 56px);
+  flex-wrap: wrap;
+}
+
+.social-handles,
+.contact-page-redirect {
+  flex: 1;
+  min-width: min(100%, 300px);
+}
+
+.contact-info-detailes {
+  display: flex;
+  align-items: center;
+  margin-bottom: clamp(24px, 3vh, 32px);
+  transition: transform 0.3s ease;
+}
+
+.contact-info-detailes:hover {
+  transform: translateX(4px);
+}
+
+.contact-info-detailes-img {
+  flex-shrink: 0;
+}
+
+.contact-info-detailes-img img {
+  width: clamp(70px, 12vw, 90px);
+  height: clamp(35px, 6vw, 45px);
+  object-fit: contain;
+  margin-right: clamp(16px, 2vw, 20px);
+}
+
+.contact-info-detailes-desc a {
+  font-style: normal;
+  margin: 0;
+  font-size: clamp(18px, 2vw, 20px);
+  color: #fafafa;
+  text-decoration: none;
+  font-weight: 600;
+  transition: opacity 0.3s ease;
+}
+
+.contact-info-detailes-desc a:hover {
+  opacity: 0.7;
+}
+
+.contact-info-detailes-desc p {
+  font-size: clamp(14px, 1.3vw, 15px);
+  color: #DDD;
+  line-height: 1.5;
+  margin-top: 4px;
+}
+
+.redirect-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  text-align: left;
+  background: rgba(0, 0, 0, 0.2);
+  padding: clamp(32px, 4vw, 40px);
+  border-radius: 4px;
+}
+
+.redirect-box h3 {
+  margin-bottom: clamp(12px, 1.5vh, 16px);
+  color: #fafafa;
+  font-size: clamp(20px, 2.5vw, 24px);
+  font-weight: 600;
+}
+
+.redirect-box p {
+  font-size: clamp(14px, 1.5vw, 16px);
+  margin-bottom: clamp(24px, 3vh, 32px);
+  line-height: 1.6;
+  color: #DDD;
+}
+
+.redirect-btn {
+  display: inline-block;
+  padding: clamp(12px, 1.5vh, 14px) clamp(24px, 3vw, 32px);
+  background: #1a1a1a;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: clamp(14px, 1.5vw, 15px);
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  text-align: center;
+  width: fit-content;
+}
+
+.redirect-btn:hover {
+  background: #333;
+  transform: translateY(-2px);
+}
+
+/* ============ RESPONSIVE BREAKPOINTS ============ */
+
+/* 4K and Large Screens */
+@media (min-width: 2560px) {
+  header,
+  .hero-section,
+  .journey,
+  .service,
+  .Contact {
+    padding-left: 120px;
+    padding-right: 120px;
+  }
+}
+
+/* Desktop to Laptop */
+@media (min-width: 1024px) and (max-width: 1439px) {
+  .service-card-area {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablet Landscape */
+@media (min-width: 768px) and (max-width: 1023px) {
+  header {
+    padding: 20px 32px;
+  }
+  
+  .journey,
+  .service {
+    flex-direction: column;
+  }
+  
+  .service-card-area {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablet Portrait */
+@media (min-width: 600px) and (max-width: 767px) {
+  header {
+    padding: 18px 24px;
+  }
+  
+  nav {
+    gap: 16px;
+  }
+  
+  .journey,
+  .service {
+    flex-direction: column;
+  }
+  
+  .service-card-area {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile Landscape */
+@media (min-width: 480px) and (max-width: 599px) {
+  header {
+    padding: 16px 20px;
+  }
+  
+  nav {
+    gap: 12px;
+  }
+  
+  .journey,
+  .service {
+    flex-direction: column;
+  }
+  
+  .service-card-area {
+    grid-template-columns: 1fr;
+  }
+  
+  .hero-button-holders {
+    flex-direction: column;
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .hero-button,
+  .hero-btn {
+    width: 100%;
+  }
+}
+
+/* Mobile Portrait */
+@media (max-width: 479px) {
+  header {
+    padding: 14px 16px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  
+  nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 16px;
+    padding-top: 8px;
+  }
+  
+  .journey,
+  .service {
+    flex-direction: column;
+    padding: 2rem 16px;
+  }
+  
+  .service-card-area {
+    grid-template-columns: 1fr;
+  }
+  
+  .hero-button-holders {
+    flex-direction: column;
+    width: 100%;
+    max-width: 280px;
+  }
+  
+  .hero-button,
+  .hero-btn {
+    width: 100%;
+  }
+  
+  .contact-info {
+    flex-direction: column;
+  }
+  
+  .contact-info-detailes {
+    flex-direction: row;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 360px) {
+  header {
+    padding: 12px;
+  }
+  
+  .brand {
+    font-size: 20px;
+  }
+  
+  nav a {
+    font-size: 13px;
+  }
+  
+  .journey,
+  .service {
+    padding: 1.5rem 12px;
+  }
+  
+  .contact-info-detailes {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .contact-info-detailes-img img {
+    margin-right: 0;
+    margin-bottom: 8px;
+  }
+}
